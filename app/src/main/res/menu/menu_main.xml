@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://android.com"
+    xmlns:app="http://android.com">
+    <item
+        android:id="@+id/action_about"
+        android:title="Tentang Aplikasi"
+        app:showAsAction="never" />
+</menu>
